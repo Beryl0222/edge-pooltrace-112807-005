@@ -94,12 +94,25 @@
       1
     ]
   ],
+  "block_coverage": {
+    "R": [
+      [
+        1,
+        "coverage"
+      ],
+      [
+        2,
+        "coverage"
+      ]
+    ]
+  },
   "tensors": [
     "left",
     "right",
     "replacement",
     "coverage",
     "confidence",
-    "cotangent"
+    "cotangent",
+    "left_after_sensor_gap"
   ]
 }
